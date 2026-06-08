@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Best Friend Day Hansika ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+overflow-x:hidden;
+color:white;
+text-align:center;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:30px;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+animation:fadeIn 2s ease;
+}
+
+h2{
+font-size:2rem;
+margin-bottom:20px;
+}
+
+p{
+max-width:700px;
+line-height:1.8;
+font-size:1.1rem;
+}
+
+.glass{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 8px 32px rgba(0,0,0,0.2);
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff4f81;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+margin-top:25px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+width:100%;
+max-width:1000px;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+height:280px;
+object-fit:cover;
+box-shadow:0 8px 25px rgba(0,0,0,.2);
+}
+
+.timeline{
+max-width:700px;
+}
+
+.timeline div{
+background:rgba(255,255,255,.2);
+margin:15px;
+padding:15px;
+border-radius:15px;
+}
+
+.heart{
+position:fixed;
+bottom:-10px;
+font-size:25px;
+animation:float 8s linear infinite;
+opacity:.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+}
+100%{
+transform:translateY(-120vh);
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+#final{
+background:linear-gradient(135deg,#ff4f81,#ff758c);
+}
+
+.music{
+position:fixed;
+top:20px;
+right:20px;
+z-index:999;
+}
+</style>
+</head>
+
+<body>
+
+<button class="btn music" onclick="toggleMusic()">🎵 Music</button>
+
+<audio id="song" loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<section>
+<div class="glass">
+<h1>❤️ Happy Best Friend Day ❤️</h1>
+<h2>Hansika & Rudraksh</h2>
+<p>
+A small surprise made with lots of gratitude,
+memories, and friendship.
+</p>
+</div>
+</section>
+
+<section>
+<div class="glass">
+<h2>🌸 Our Friendship Story 🌸</h2>
+<p>
+Some people enter life and change it forever.
+You are one of those people.
+Thank you for every laugh,
+every conversation,
+every memory,
+and every moment that made life brighter.
+</p>
+</div>
+</section>
+
+<section>
+<h2>📸 Best Friend Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1">
+
+<img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659">
+
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac">
+
+</div>
+</section>
+
+<section>
+<h2>✨ Memory Timeline ✨</h2>
+
+<div class="timeline">
+
+<div>🌷 The day our friendship started.</div>
+
+<div>😂 Countless laughs together.</div>
+
+<div>🤝 Always supporting each other.</div>
+
+<div>💖 Creating beautiful memories.</div>
+
+<div>🌟 More memories waiting ahead.</div>
+
+</div>
+</section>
+
+<section>
+<div class="glass">
+
+<h2>🎁 Surprise Message</h2>
+
+<p>
+Dear Hansika,
+<br><br>
+
+Happy Best Friend Day!
+<br><br>
+
+Thank you for coming into my life and making ordinary days feel special.
+
+Your friendship means more than words can explain.
+
+Through laughter, fun moments and countless memories, you've become one of the most important people in my life.
+
+No matter where life takes us, I will always be grateful for every memory we have created together.
+
+Thank you for being supportive, caring and for always being yourself.
+
+You are not just my best friend —
+you are a part of my happiest memories.
+
+Thank you for being in my life.
+<br><br>
+
+Forever your best friend,
+<br>
+❤️ Rudraksh ❤️
+
+</p>
+
+<button class="btn" onclick="showConfetti()">
+Click For Final Surprise 🎉
+</button>
+
+</div>
+</section>
+
+<section id="final">
+
+<h1>❤️ Thank You Hansika ❤️</h1>
+
+<h2>For Coming Into My Life</h2>
+
+<p>
+No matter what happens in the future,
+our memories will always stay special.
+<br><br>
+Happy Best Friend Day 🌸
+</p>
+
+</section>
+
+<script>
+
+function createHeart(){
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(Math.random()*5+4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},9000);
+}
+
+setInterval(createHeart,400);
+
+function showConfetti(){
+
+for(let i=0;i<100;i++){
+
+let conf=document.createElement("div");
+
+conf.innerHTML="🎉";
+
+conf.style.position="fixed";
+
+conf.style.left=Math.random()*100+"vw";
+
+conf.style.top=Math.random()*100+"vh";
+
+conf.style.fontSize="30px";
+
+document.body.appendChild(conf);
+
+setTimeout(()=>{
+conf.remove();
+},3000);
+}
+
+alert("Happy Best Friend Day Hansika ❤️");
+}
+
+function toggleMusic(){
+
+let song=document.getElementById("song");
+
+if(song.paused){
+song.play();
+}
+else{
+song.pause();
+}
+
+}
+
+</script>
+
+</body>
+</html>
